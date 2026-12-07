@@ -163,13 +163,6 @@ function Reports() {
             {generated && (
                 <>
                <ReportPage filters = {filters}/>
-               <PieChartCompo
-                            fromDate = {filters.fromDate}
-                            toDate = {filters.toDate}
-                            transactionType = {filters.transactionType}
-                            category = {filters.category}
-                            paymentMethod = {filters.paymentMethod} />
-            
             </>)}
 
         </div>

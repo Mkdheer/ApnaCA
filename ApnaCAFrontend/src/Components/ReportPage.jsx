@@ -2,6 +2,8 @@ import { useContext, useEffect, useState } from "react";
 import SummaryCards from "./SummaryCards";
 import { ReportContext } from "../Contexts/ReportContext";
 import "../Css/ReportPage.css";
+import PieChartCompo from "./PieChart";
+
 function ReportPage({filters}){
     const [reportData, setReportData] = useState({
         net_amt : 0,
@@ -79,6 +81,12 @@ if (error) {
                     />
                 </div>
             </div>
+            <PieChartCompo
+                            fromDate = {filters.fromDate}
+                            toDate = {filters.toDate}
+                            transactionType = {filters.transactionType}
+                            category = {filters.category}
+                            paymentMethod = {filters.paymentMethod} />
         </>
     );
 }   
